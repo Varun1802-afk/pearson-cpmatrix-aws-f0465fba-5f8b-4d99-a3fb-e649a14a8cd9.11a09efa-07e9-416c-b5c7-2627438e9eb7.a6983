@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Dashboard | Certification account preview</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="history.css">
+  <script defer src="url-params.js"></script>
+  <script defer src="history.js"></script>
+  <script defer src="sidebar.js"></script>
+  <link rel="stylesheet" href="preview.css">
+</head>
+
+<body>
+  <div class="preview-note" role="note">Simulated portal <span aria-hidden="true">·</span> Sample records</div>
+  <header class="topbar">
+    <button type="button" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="true" id="menu">
+      <svg viewBox="0 0 16 16" aria-hidden="true">
+        <path d="M1 4h14M1 8h14M1 12h14" />
+      </svg>
+    </button>
+    <h1 id="view-title">Dashboard</h1>
+    <div class="user">
+      <div><strong>Vanshika T.</strong><span>AWS••••4863</span></div>
+      <span class="chevron"></span>
+    </div>
+  </header>
+  <div class="shade" aria-hidden="true"></div>
+  <aside id="sidebar">
+    <img class="partners" src="assets/partners.png" alt="Alpine Testing Solutions and AWS" width="733" height="150">
+    <nav aria-label="Account sections">
+      <ul>
+        <li>
+          <details open>
+            <summary class="row">Home<span class="chevron" aria-hidden="true"></span></summary>
+            <ul class="submenu">
+              <li><button type="button" aria-pressed="true" data-view="dashboard">Dashboard</button></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details open>
+            <summary class="row">Profile<span class="chevron" aria-hidden="true"></span></summary>
+            <ul class="submenu">
+              <li><button type="button" aria-pressed="false" data-view="account">Account</button></li>
+              <li><button type="button" aria-pressed="false" data-view="address">Address</button></li>
+              <li><button type="button" aria-pressed="false" data-view="email-preferences">Email preferences</button>
+              </li>
+              <li><button type="button" aria-pressed="false" data-view="profile-questions">Profile questions</button>
+              </li>
+              <li><button type="button" aria-pressed="false" data-view="request-merge">Request Merge</button></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details open>
+            <summary class="row">Exam Registration<span class="chevron" aria-hidden="true"></span></summary>
+            <ul class="submenu">
+              <li><button type="button" aria-pressed="false" data-view="schedule-an-exam">Schedule an exam</button></li>
+              <li><button type="button" aria-pressed="false" data-view="exam-accommodations">Exam
+                  accommodations</button></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details open>
+            <summary class="row">Exam History<span class="chevron" aria-hidden="true"></span></summary>
+            <ul class="submenu">
+              <li><button type="button" aria-pressed="false" data-view="exam-history">Exam history</button></li>
+              <li><button type="button" aria-pressed="false" data-view="teen-testing-policy">Teen testing
+                  policy</button></li>
+              <li><button type="button" aria-pressed="false" data-view="training">Training</button></li>
+              <li><button type="button" aria-pressed="false" data-view="microcredentials">Microcredentials</button></li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details>
+            <summary class="row">Certifications<span class="chevron" aria-hidden="true"></span></summary>
+            <ul class="submenu">
+              <li><button type="button" aria-pressed="false" data-view="certifications">Certification status</button>
+              </li>
+              <li><button type="button" aria-pressed="false" data-view="agreement">Agreement</button></li>
+            </ul>
+          </details>
+        </li>
+        <li><button type="button" class="row destination" aria-pressed="false" data-view="benefits">Benefits<span
+              class="chevron"></span></button></li>
+        <li><button type="button" class="row destination" aria-pressed="false" data-view="digital-badges">Digital
+            Badges<span class="chevron"></span></button></li>
+        <li><button type="button" class="row support destination" aria-pressed="false" data-view="support"><span>Support
+              and FAQs</span>
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M8 4H2v10h10V8M7 9l7-7M9 2h5v5" />
+            </svg>
+          </button></li>
+      </ul>
+    </nav>
+  </aside>
+  <div class="page-loader" role="status" aria-label="Loading page" hidden>
+    <div class="ripples" aria-hidden="true"><i></i><i></i><i></i></div>
+  </div>
+  <main id="unfinished" aria-labelledby="view-title" hidden>
+    <footer class="history-footer">© 2019–2026 Alpine Testing Inc.</footer>
+  </main>
+  <main id="dashboard">
+    <section class="card news" aria-label="Account notices">
+      <img class="banner" src="assets/showcase.png" width="1600" height="200"
+        alt="You've earned it. Display it. Turn yours into a professionally printed showpiece for your office, home, and anywhere success matters. Preview yours.">
+      <p class="notice"><strong>Attention!</strong> The Pearson accommodation process is changing.<br>
+        Go to the accommodation section to get more information.</p>
+    </section>
+    <section class="card welcome">
+      <h2>Welcome to your AWS Certification Account</h2>
+      <div class="copy">
+        <p>Launch, reschedule, or cancel your exam by navigating to the <a href="#schedule-an-exam"
+            class="visited schedule">Schedule an exam</a> page.</p>
+        <p><strong>Attention:</strong> &nbsp;Please verify that your <a href="#account">candidate profile
+            information</a> is up-to-date.</p>
+        <p class="tips"><strong>Review these tips before scheduling your exam:</strong></p>
+        <ul>
+          <li><a href="#exam-guide">Learn what to expect before, during, and after your exam</a>.</li>
+          <li><a href="#id-policy">Review ID policy and requirements</a></li>
+          <li><a href="#exam-options">Review options for taking exams</a></li>
+          <li><a href="#exam-accommodations" class="visited">Request accommodations</a> (additional testing time for
+            non-native English speakers)</li>
+          <li>If you are already AWS Certified, <a href="#benefits">review your available benefits including discount
+              vouchers</a></li>
+        </ul>
+        <p><strong><a href="#exam-accommodations">Manage my Accommodations at Pearson</a></strong></p>
+        <p><strong><a class="pearson" href="launch.html" target="_blank" rel="noopener"
+              title="Open Pearson account preview in a new window">Manage my Pearson account</a></strong></p>
+        <ul>
+          <li>Launch online exams</li>
+          <li>Download receipts for your exam</li>
+          <li>Use the <a href="#pearson-help">Pearson</a> search feature to find answers to common questions about
+            scheduling, accommodations, test day policies, and other frequently asked topics.</li>
+        </ul>
+      </div>
+    </section>
+    <section class="card section-heading appointments">
+      <h2>Upcoming Appointments</h2>
+      <a class="pager" href="#schedule-an-exam">Scheduling
+        <svg viewBox="0 0 40 16" aria-hidden="true">
+          <path d="m11 3-5 5 5 5m18-10 5 5-5 5" />
+        </svg>
+      </a>
+    </section>
+    <section class="announcements" aria-labelledby="announcements-title">
+      <header class="card section-heading">
+        <h2 id="announcements-title">Announcements</h2>
+        <a class="pager" href="#announcements">View all
+          <svg viewBox="0 0 40 16" aria-hidden="true">
+            <path d="m11 3-5 5 5 5" />
+            <path class="next" d="m29 3 5 5-5 5" />
+          </svg>
+        </a>
+      </header>
+      <div class="announcement-list">
+        <article>
+          <time datetime="2026-06-23">2026-06-23</time>
+          <h3>New way to maintain your AWS Certification</h3>
+          <p>Extend for 1 year by training on AWS Skill Builder</p>
+          <a href="#maintain-certification" class="more">View more</a>
+        </article>
+        <article>
+          <time datetime="2026-09-01">2026-09-01</time>
+          <h3>AWS Certified AI Business Strategist</h3>
+          <p>Beta Registration Open</p>
+          <a href="#ai-business-strategist" class="more">View more</a>
+        </article>
+        <article>
+          <time datetime="2026-07-14">2026-07-14</time>
+          <h3>Machine Learning Engineer - Associate Update</h3>
+          <p>Updated Version of MLA coming soon.</p>
+          <a href="#machine-learning-engineer" class="more">View more</a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <main id="exam-history" aria-label="Exam history" hidden>
+    <div class="history-body">
+      <section class="card history-guide" id="cert-guide" hidden>
+        <h2>Things to know about your certifications</h2>
+        <ul>
+          <li><strong>You get a badge.</strong> You can share a digital badge from <a href="#digital-badges">Digital
+              Badges</a>.</li>
+          <li><strong>They’re active for 3 years.</strong> Check each card for its expiration date.</li>
+          <li><strong>They come with benefits.</strong> Visit the <a href="#benefits">Benefits page</a> to explore your
+            benefits.</li>
+        </ul>
+        <p><strong>Printed certificates</strong> are available through Certifyd for eligible credentials. These sample
+          records cannot be used to order or verify a certificate.</p>
+      </section>
+      <section class="card history-guide" id="exam-guide">
+        <h2>What you can do with your exam history</h2>
+        <ul>
+          <li><strong>View your results:</strong> You’ll receive an email when your exam results are available here.
+            This can take up to 5 business days. If your results aren’t listed here within 5 business days after the
+            exam, <a href="#support">contact AWS Training and Certification Support</a>.</li>
+          <li><strong>Download your results:</strong> You can download a PDF of your exam score report by selecting the
+            download icon located at the bottom of your exam card in your exam history shown below.</li>
+        </ul>
+      </section>
+      <div class="card filter-bar" role="search" aria-label="Find records">
+        <svg class="funnel" aria-hidden="true" viewBox="0 0 18 18">
+          <path d="M2 3h14v3l-5.5 5v4l-3 1v-5L2 6Z" />
+        </svg>
+        <label class="history-search">
+          <svg aria-hidden="true" viewBox="0 0 18 18">
+            <circle cx="7.5" cy="7.5" r="5.7" />
+            <path d="m12 12 4 4" />
+          </svg>
+          <input type="search" id="find-exam" placeholder="Search" aria-label="Search exam history" autocomplete="off">
+        </label>
+        <div class="select-field group-filter">
+          <select id="exam-group" aria-label="Filter by Group">
+            <option value="">Filter by Group</option>
+            <option>Foundational</option>
+            <option>Associate</option>
+            <option>Professional</option>
+            <option>Specialty</option>
+          </select>
+        </div>
+        <div class="layout-switch" role="group" aria-label="Results layout">
+          <button type="button" aria-label="Grid view" title="Grid view" aria-pressed="true" data-mode="grid">
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M1.5 1.5H7V7H1.5ZM9 1.5h5.5V7H9ZM1.5 9H7v5.5H1.5ZM9 9h5.5v5.5H9Z" />
+            </svg>
+          </button>
+          <button type="button" aria-label="List view" title="List view" aria-pressed="false" data-mode="list">
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M1.5 2h13v2.5h-13ZM1.5 7h13v2.5h-13ZM1.5 12h13v2.5h-13Z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="card sort-bar">
+        <div class="sort-control" role="group" aria-label="Sort by">
+          <strong>SORT BY</strong>
+          <button type="button" data-key="grade">Grade</button>
+          <button type="button" data-key="name">Name</button>
+          <button type="button" data-key="code">Code</button>
+          <button type="button" data-key="date">Exam Date</button>
+          <button type="button" data-key="registration">Registration Number</button>
+          <button type="button" data-key="group">Group</button>
+        </div>
+        <div class="pages">
+          <label for="count">Items per page:</label>
+          <div class="select-field"><select id="count">
+              <option>1</option>
+              <option>5</option>
+              <option>10</option>
+              <option selected>25</option>
+              <option>50</option>
+            </select></div>
+          <span id="range" aria-live="polite"></span>
+          <button type="button" data-page="first" aria-label="First page"><svg viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M3 3v10m10-10-5 5 5 5" />
+            </svg></button>
+          <button type="button" data-page="prev" aria-label="Previous page"><svg viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M10 3 5 8l5 5" />
+            </svg></button>
+          <button type="button" data-page="next" aria-label="Next page"><svg viewBox="0 0 16 16" aria-hidden="true">
+              <path d="m6 3 5 5-5 5" />
+            </svg></button>
+          <button type="button" data-page="last" aria-label="Last page"><svg viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M13 3v10M3 3l5 5-5 5" />
+            </svg></button>
+        </div>
+      </div>
+      <section id="exam-results" aria-label="Exam results"></section>
+      <div class="no-results" hidden>
+        <p>No records match your search or group filter.</p>
+        <button type="button" id="reset-exams">Clear filters</button>
+      </div>
+    </div>
+    <footer class="history-footer">© 2019–2026 Alpine Testing Inc.</footer>
+  </main>
+  <template id="exam-template">
+    <article class="exam">
+      <header>
+        <strong data-label="grade"></strong>
+        <span class="warning" aria-hidden="true">
+          <svg viewBox="0 0 20 20">
+            <path d="M9 2.5a1.1 1.1 0 0 1 2 0l7 14a1 1 0 0 1-.9 1.5H2.9a1 1 0 0 1-.9-1.5Z M10 7v5m0 2.5v.3" />
+          </svg>
+        </span>
+      </header>
+      <div class="exam-details">
+        <div class="exam-name">
+          <span data-label="group"></span>
+          <h3 data-label="name"></h3>
+          <span data-label="code"></span>
+        </div>
+        <dl>
+          <div>
+            <dt>Exam Date</dt>
+            <dd data-label="date"></dd>
+          </div>
+          <div>
+            <dt>Registration Number</dt>
+            <dd data-label="registration"></dd>
+          </div>
+        </dl>
+      </div>
+      <footer>
+        <a class="download-exam" download>
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M8 1.5v8m-2.5-2.7L8 9.5l2.5-2.7M5 9H3l-1 2v2.5h12V11l-1-2h-2M4 11.7h8" />
+          </svg>
+        </a>
+        <span class="copy-label"></span>
+      </footer>
+    </article>
+  </template>
+  <template id="cert-template">
+    <article class="exam certification">
+      <header>
+        <strong>Active · Sample</strong>
+        <span class="warning" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="9" r="7" />
+            <circle cx="12" cy="9" r="3.5" />
+            <path d="M7 14 4 21l4-1 2 2 2-6 2 6 2-2 4 1-3-7" />
+          </svg>
+        </span>
+      </header>
+      <div class="exam-details">
+        <div class="exam-name">
+          <span data-label="group"></span>
+          <h3 data-label="name"></h3>
+          <span data-label="code"></span>
+        </div>
+        <dl>
+          <div>
+            <dt>Active Date</dt>
+            <dd data-label="date"></dd>
+          </div>
+          <div>
+            <dt>Expiration Date</dt>
+            <dd data-label="expires"></dd>
+          </div>
+        </dl>
+      </div>
+      <footer>
+        <span class="copy-label">Sample record</span>
+        <a class="more" target="_blank" rel="noopener">View more</a>
+      </footer>
+    </article>
+  </template>
+</body>
+
+</html>

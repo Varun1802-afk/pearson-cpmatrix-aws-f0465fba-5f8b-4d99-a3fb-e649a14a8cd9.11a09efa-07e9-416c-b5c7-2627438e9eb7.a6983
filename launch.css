@@ -1,0 +1,36 @@
+#launch{height:calc(100vh - var(--note));height:calc(100dvh - var(--note));display:grid;background:white}
+#launch [hidden]{display:none}
+#loading,#processing{display:flex;align-items:center;justify-content:center}
+#loading{background:#525e68;color:white;font-size:1rem;font-weight:700;letter-spacing:.22em}
+#loading span{animation:wave 1.45s ease-in-out infinite;animation-delay:calc(var(--n,0) * 85ms)}
+#loading span:nth-child(2){--n:1}
+#loading span:nth-child(3){--n:2}
+#loading span:nth-child(4){--n:3}
+#loading span:nth-child(5){--n:4}
+#loading span:nth-child(6){--n:5}
+#loading span:nth-child(7){--n:6}
+@keyframes wave{
+  0%,52%,100%{transform:translateY(0)}
+  20%{transform:translateY(-.6em)}
+  38%{transform:translateY(.22em)}
+}
+#connection{display:flex;flex-direction:column;background:#f3f3f3;overflow:auto}
+#connection h1{display:flex;align-items:center;gap:1rem;min-height:4.375rem;padding-left:2.5rem}
+#connection h1::before{content:"";width:.9rem;height:.55rem;background:linear-gradient(currentColor,currentColor) center/100% 1px no-repeat;border-block:1px solid}
+#connection .card{
+  display:grid;justify-items:center;gap:1.25rem;margin:1rem 2rem 2rem;padding:2rem;
+  font-size:.875rem;letter-spacing:.08em;text-align:center;text-transform:uppercase
+}
+#connection .card i{width:1rem;height:1rem;border:2px solid #0972d2;border-right-color:transparent;border-radius:50%;animation:rotate .75s linear infinite}
+@keyframes rotate{to{transform:rotate(360deg)}}
+#connection a{background:#ff8417;color:#141820;min-width:8.75rem;padding:.65rem 1rem;text-decoration:none;font-weight:700}
+#connection a:hover{background:#ffab4f}
+#connection footer{margin-top:auto;padding:1rem 2rem;font-size:.75rem;background:white;border-top:2px solid #df7900}
+#processing{font:500 clamp(1.35rem,2.25vw,2.75rem)/1.2 Arial,sans-serif;color:#333;text-align:center}
+@media(max-width:40rem){
+  #connection h1{padding-left:1rem}
+  #connection .card{margin-inline:1rem;padding-inline:.5rem}
+}
+@media(prefers-reduced-motion:reduce){
+  #loading span,#connection .card i{animation:none}
+}

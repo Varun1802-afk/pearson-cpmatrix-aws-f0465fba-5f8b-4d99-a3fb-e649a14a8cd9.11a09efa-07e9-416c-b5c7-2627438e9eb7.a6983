@@ -1,0 +1,13 @@
+:root{--note:calc(2rem + env(safe-area-inset-bottom,0px));scroll-padding-bottom:var(--note)}
+body{padding-bottom:var(--note)}
+.preview-note{
+  position:fixed;inset:auto 0 0;z-index:5;
+  display:flex;align-items:center;justify-content:center;gap:.55rem;
+  height:var(--note);padding-bottom:env(safe-area-inset-bottom,0px);
+  color:#164768;background:#e8f4fc;border-top:1px solid #bfdbec;
+  font-size:.8125rem;font-weight:700
+}
+#sidebar,.page-loader{bottom:var(--note)}
+body:has(.topbar) main{height:calc(100vh - var(--note));height:calc(100dvh - var(--note))}
+dialog::backdrop{bottom:var(--note)}
+dialog{bottom:var(--note);max-height:calc(96dvh - var(--note))}

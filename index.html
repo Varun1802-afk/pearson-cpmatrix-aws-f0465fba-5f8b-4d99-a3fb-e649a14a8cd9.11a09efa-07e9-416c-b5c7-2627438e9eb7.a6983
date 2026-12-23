@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'none'; style-src 'self'; font-src 'self'; script-src 'self'; form-action 'self'; base-uri 'none'">
+  <title>Sample sign-in | Training and Certification</title>
+  <link rel="stylesheet" href="entry.css">
+  <link rel="stylesheet" href="preview.css">
+  <script defer src="url-params.js"></script>
+</head>
+
+<body>
+  <header>
+    <svg viewBox="0 0 40 36" aria-hidden="true">
+      <path d="M2 12 20 3l18 9-18 9zM8 16v10q12 10 24 0V16M38 12v13" />
+    </svg>
+    <strong>Training and Certification</strong>
+    <span lang="en">English</span>
+  </header>
+  <main>
+    <section aria-labelledby="title">
+      <h1 id="title">Simulated sign-in</h1>
+      <form action="dashboard.html" method="get" autocomplete="off">
+        <label for="alias">Sample email address</label>
+        <div class="address">
+          <input id="alias" type="text" required maxlength="40" pattern="[a-zA-Z0-9._]+"
+            placeholder="Enter a sample alias" autocomplete="off" autocapitalize="none" spellcheck="false"
+            title="Use letters, numbers, periods or underscores before @example.com" aria-describedby="domain privacy">
+          <span id="domain">@example.com</span>
+        </div>
+        <label class="remember"><input type="checkbox" disabled>Remember how I sign in</label>
+        <button type="submit">Continue</button>
+      </form>
+      <div class="divider">Or continue with</div>
+      <div class="providers" role="group" aria-label="Illustrative sign-in options only">
+        <button type="button" disabled>Google</button>
+        <button type="button" disabled>Apple</button>
+        <button type="button" disabled>GitHub</button>
+        <button type="button" disabled>Amazon</button>
+      </div>
+      <p id="privacy">Continue opens a dashboard with sample records. This walkthrough doesn’t save or send your entry.
+        Account preferences and provider sign-ins are disabled.</p>
+    </section>
+    <details>
+      <summary>Get help signing in</summary>
+      <p>Type a short alias such as <strong>guest</strong> in the blank field, then choose <strong>Continue</strong>.
+        The sample domain is already filled in.</p>
+    </details>
+  </main>
+  <footer class="preview-note">Simulated portal <span aria-hidden="true">·</span> Sample records</footer>
+</body>
+
+</html>
