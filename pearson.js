@@ -4,16 +4,16 @@ const exams = new Map([
     date: 'Wednesday, December 23, 2026',
     time: '1:00 PM',
     location: 'Positive Solutions',
-    order: '••••-••••-1666',
-    registration: '•••••9311'
+    order: '0082-0599-8381',
+    registration: '552189311'
   }],
   ['clf-c02', {
     name: 'CLF-C02: AWS Certified Cloud Practitioner',
     date: 'Monday, December 7, 2026',
     time: '11:30 AM',
     location: 'Matraex Coretech Private Limited',
-    order: '••••-••••-8381',
-    registration: '•••••6498'
+    order: '0081-9165-1666',
+    registration: '553396498'
   }]
 ]);
 
@@ -54,7 +54,7 @@ function render(route) {
   const exam = exams.get(route);
   const screen = exam ? 'detail' : route;
   const heading = { dashboard: 'Dashboard', history: 'Exam history', detail: 'Exam Appointment History' }[screen];
-  document.title = 'Pearson VUE preview | ' + heading;
+  document.title = 'Pearson VUE- ' + heading;
   title.textContent = heading;
   document.querySelectorAll('[data-screen]').forEach(el => el.hidden = el.dataset.screen !== screen);
   document.querySelector('#back-link').hidden = !exam;

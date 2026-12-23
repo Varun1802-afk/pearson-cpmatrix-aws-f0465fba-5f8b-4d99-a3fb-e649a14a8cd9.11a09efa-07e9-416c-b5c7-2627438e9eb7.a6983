@@ -4,7 +4,14 @@ const sample = {
   code: 'CLF-C02', date: '2026-12-07', registration: '•••••6498',
   pdf: 'assets/exam-history-sample.pdf'
 };
-const exams = [{ ...sample, id: 1 }, { ...sample, id: 2 }];
+const exams = [{
+  id: 1, grade: 'Active', group: 'Foundational', name: 'AWS Certified AI Practitioner',
+  code: 'AIF', date: '2026-12-23', expires: '2029-12-23', appointment: 'aif-c01'
+},
+{
+  id: 2, grade: 'Active', group: 'Foundational', name: 'AWS Certified Cloud Practitioner',
+  code: 'CLF', date: '2026-07-01', expires: '2029-07-01', appointment: 'clf-c02'
+}];
 const certifications = [
   {
     id: 1, grade: 'Active', group: 'Foundational', name: 'AWS Certified AI Practitioner',

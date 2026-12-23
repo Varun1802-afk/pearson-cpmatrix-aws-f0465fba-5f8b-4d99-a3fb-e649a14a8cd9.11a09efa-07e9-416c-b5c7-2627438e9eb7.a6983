@@ -27,7 +27,7 @@ const extraTitles = new Map(Object.entries({
   'announcements': 'Announcements'
 }));
 document.querySelectorAll('.announcement-list article').forEach(article => {
-  extraTitles.set(article.querySelector('.more').hash.slice(1),article.querySelector('h3').textContent);
+  extraTitles.set(article.querySelector('.more').hash.slice(1), article.querySelector('h3').textContent);
 });
 const loader = document.querySelector('.page-loader');
 const heading = document.getElementById('view-title');
@@ -48,17 +48,17 @@ function renderPage(route, title, choice) {
   });
   heading.textContent = title;
   heading.title = title;
-  document.title = title + ' | Certification account preview';
+  document.title = title + ' | CertMetrics';
   destinations.forEach(item => item.setAttribute('aria-pressed', String(item === choice)));
   document.querySelectorAll('nav details').forEach(section => {
-    if(page === 'dashboard') section.open = !section.querySelector('[data-view="certifications"]');
-    else if(page === 'exam-history') section.open = section.contains(choice);
-    else if(section.contains(choice)) section.open = true;
+    if (page === 'dashboard') section.open = !section.querySelector('[data-view="certifications"]');
+    else if (page === 'exam-history') section.open = section.contains(choice);
+    else if (section.contains(choice)) section.open = true;
   });
   if (page !== 'unfinished') document.querySelector('#sidebar').scrollTop = 0;
-  loader.classList.toggle('continuous',page === 'unfinished');
+  loader.classList.toggle('continuous', page === 'unfinished');
   if (page !== 'unfinished') {
-    finishTimer = setTimeout(() => { loader.hidden = true; },reduceMotion.matches ? 0 : 270);
+    finishTimer = setTimeout(() => { loader.hidden = true; }, reduceMotion.matches ? 0 : 270);
   }
 }
 function navigate(initial = false) {
@@ -76,7 +76,7 @@ function navigate(initial = false) {
   if (initial || reduceMotion.matches) renderPage(route, title, choice);
   else swapTimer = setTimeout(() => renderPage(route, title, choice), 450);
 }
-destinations.forEach((button,route) => button.addEventListener('click', () => {
+destinations.forEach((button, route) => button.addEventListener('click', () => {
   if (location.hash === '#' + route) navigate();
   else location.hash = route;
 }));
