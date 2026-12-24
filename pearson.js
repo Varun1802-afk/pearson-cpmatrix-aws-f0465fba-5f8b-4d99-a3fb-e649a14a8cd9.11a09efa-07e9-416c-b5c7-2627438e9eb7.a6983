@@ -4,8 +4,8 @@ const exams = new Map([
     date: 'Wednesday, December 23, 2026',
     time: '1:00 PM',
     location: 'Positive Solutions',
-    order: '0082-0599-8381',
-    registration: '552189311'
+    order: '0082-3363-3902',
+    registration: '555755496'
   }],
   ['clf-c02', {
     name: 'CLF-C02: AWS Certified Cloud Practitioner',
