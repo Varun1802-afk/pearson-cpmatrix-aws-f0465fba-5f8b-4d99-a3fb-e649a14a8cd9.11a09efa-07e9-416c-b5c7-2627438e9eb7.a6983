@@ -6,11 +6,11 @@ const sample = {
 };
 const exams = [{
   id: 1, grade: 'Pass', group: 'Foundational', name: 'AWS Certified AI Practitioner',
-  code: 'AIF', date: '2026-12-23', expires: '2029-12-23', appointment: 'aif-c01', registration: '555755496'
+  code: 'AIF', date: '2026-12-23', expires: '2029-12-23', appointment: 'aif-c01', registration: '555755496', pdf: 'assets/AWS Certified AI Practitioner.pdf'
 },
 {
   id: 2, grade: 'Pass', group: 'Foundational', name: 'AWS Certified Cloud Practitioner',
-  code: 'CLF', date: '2026-07-01', expires: '2029-07-01', appointment: 'clf-c02', registration: '540201997'
+  code: 'CLF', date: '2026-07-01', expires: '2029-07-01', appointment: 'clf-c02', registration: '540201997', pdf: 'assets/AWS Certified AI Practitioner.pdf'
 }];
 const certifications = [
   {
